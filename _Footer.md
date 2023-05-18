@@ -1,1 +1,1 @@
-[Google](https://www.google.com)  -- [Yahoo](https://www.yahoo.com)
+[Google](https://www.google.com)    |    [Yahoo](https://www.yahoo.com)
